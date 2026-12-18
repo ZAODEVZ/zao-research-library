@@ -8,6 +8,6 @@ Browse by topic: [agents](research/agents/), [brand](research/brand/), [business
 
 ## What is in here, and what is not
 
-This is a copy of the full library, filtered. A doc is copied only if a check finds nothing personal, private or money-between-people in it: no meeting notes or call transcripts, no quotes from private chats, no personal contact details. Anything the check flags stays in the private library. The copy is refreshed from the library on a schedule.
+This is a copy of the full library, filtered. A doc is copied only if a check finds nothing personal, private or money-between-people in it: no meeting notes or call transcripts, no quotes from private chats, no personal contact details. Anything the check flags stays in the private library. New research is added by hand as it is cleared.
 
 Spotted something here that should not be public? Open an issue and it comes out.
