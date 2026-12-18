@@ -1,0 +1,36 @@
+# ICM: The ZAO
+
+ZAO stands for ZTalent Artist Organization. The ZAO is a decentralized impact network focused on bringing the profit margin, data, and IP rights back to artists using emerging technology like blockchain and AI. Founded by Zaal Panthaki (BetterCallZaal). Priority stack: music first, community second, technology third.
+
+Name note: the acronym ZAO = ZTalent Artist Organization; the descriptor for what it is today is a decentralized impact network. Both are correct - use the acronym for etymology, the impact-network framing for what it does.
+
+## What it is
+Not a record label or a "music community" - an impact network whose first artist domain is music. It returns three things to artists: profit margin, data, and IP rights. Technology is the means, not the headline.
+
+## Governance - the Fractal and Respect
+- Respect is the on-chain contribution currency: a soulbound OG ERC-20 plus a ZOR ERC-1155, on Optimism.
+- A weekly Respect Game ranks contributions; OREC optimistic execution settles outcomes; a Fibonacci curve shapes rewards.
+- **100+ consecutive Fractal governance weeks** since 2024-07-30 (verified by date calculation, 2026-07-16: 716 days ÷ 7 = 102 complete weeks).
+- Verified on-chain (2026-07-05): **157 unique Respect holders** (122 OG + 56 ZOR; 21 hold both), OG Gini roughly 0.73.
+
+## WaveWarZ — live traction (2026-07-16)
+- **1,245 battles** on Solana mainnet, **524.15 SOL (~$39K) lifetime volume**
+- Artists have earned 9.07 SOL automatically on-chain; traders have claimed 127.34 SOL in winnings
+- Two charity benefit battles raised ~$1,497 for HuRya Empowerment Foundation (8,500+ beneficiaries)
+- Source: wavewarz.info/api/public/stats (public API) + Doc 1077 (ZAO DAO case study)
+
+## Production lanes
+- WaveWarZ - live-traded music battles
+- ZABAL Games - the 3-month build-a-thon
+- The ZAO festivals - ZAOstock, ZAOville, ZAO-PALOOZA, ZAO-CHELLA
+- ZAO OS - the lab and monorepo where new ZAO things get prototyped before they graduate
+
+## Find it
+- thezao.xyz and zaoos.com
+- Papers: thezao.xyz/papers (whitepaper, technical whitepaper, manifesto)
+- Farcaster: the /zao and /zabal channels
+
+## Related boxes
+- Zaal (zaal)
+- ZABAL Games (zabalgamez)
+- WaveWarZ (wavewarz)
